@@ -1,3 +1,4 @@
 # patch notes
 - patch 7 — solstice fox — unit forge
 - patch 8 — solstice fox — unit forge
+- patch 9 — solstice fox — unit forge
