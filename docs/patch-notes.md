@@ -85,3 +85,4 @@
 - patch 4 — solstice fox — unit forge
 - patch 5 — solstice fox — unit forge
 - patch 6 — solstice fox — unit forge
+- patch 7 — solstice fox — unit forge
