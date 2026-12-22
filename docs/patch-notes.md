@@ -149,3 +149,4 @@
 - patch 73 — solstice fox — unit forge
 - patch 74 — solstice fox — unit forge
 - patch 75 — solstice fox — unit forge
+- patch 76 — solstice fox — unit forge
