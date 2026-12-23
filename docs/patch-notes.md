@@ -210,3 +210,4 @@
 - patch 55 — solstice fox — unit forge
 - patch 56 — solstice fox — unit forge
 - patch 57 — solstice fox — unit forge
+- patch 58 — solstice fox — unit forge
